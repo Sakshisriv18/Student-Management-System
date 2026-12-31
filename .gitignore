@@ -1,0 +1,14 @@
+# Private database credentials
+db.properties
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Compiled Java files
+*.class
+
+# Build folders
+target/
+build/
